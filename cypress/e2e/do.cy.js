@@ -8,6 +8,6 @@ describe("To do List", function () {
     cy.conatins("Add Task").click();
     cy.wait(2000);
     cy.get("#task").click().type("Talking");
-    cy.conatins("Add Task").click();
+    cy.contains("Add Task").click();
   });
 });
